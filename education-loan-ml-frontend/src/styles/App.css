@@ -1,0 +1,130 @@
+/* ===== Global Styling ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f4f4f4, #eaeef3);
+    color: #333;
+}
+
+/* ===== Main Container ===== */
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 10px;
+}
+
+/* ===== Headings ===== */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 32px;
+    letter-spacing: 0.5px;
+}
+
+/* ===== Form Card ===== */
+form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+/* ===== Inputs ===== */
+form input[type="text"],
+form input[type="number"],
+form select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.15);
+}
+
+/* ===== Submit Button ===== */
+form input[type="submit"],
+form button {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #5cb85c, #4cae4c);
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+form input[type="submit"]:hover,
+form button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(135deg, #4cae4c, #43a047);
+}
+
+/* ===== Secondary Button (Blockchain) ===== */
+form button[type="button"] {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+form button[type="button"]:hover {
+    background: linear-gradient(135deg, #2980b9, #2471a3);
+}
+
+/* ===== Result Card ===== */
+.result {
+    margin-top: 30px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.result h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.result p {
+    font-size: 15px;
+    margin: 8px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ===== Error Message ===== */
+.error {
+    margin-top: 15px;
+    color: #e74c3c;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* ===== Responsive Tweaks ===== */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    form {
+        padding: 20px;
+    }
+}

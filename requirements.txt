@@ -1,0 +1,14 @@
+# ---- Flask stack ----
+flask
+flask-cors
+flask-sqlalchemy
+
+# ---- ML + Data stack ----
+scikit-learn
+pandas
+numpy
+joblib
+
+# ---- Optional: If you used XGBoost or LightGBM (comment out if not needed) ----
+# xgboost
+# lightgbm
